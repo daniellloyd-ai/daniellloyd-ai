@@ -2,7 +2,8 @@
 
 **AI Engineer · LLMs, RAG and agents · Australian · Rio de Janeiro, Brazil (remote-friendly)**
 
-I build AI applications that work outside the notebook: retrieval systems with real evaluations, agents connected to real APIs, and deployments with tests, logs and cost tracking. 
+I build AI applications that work outside the notebook: retrieval systems with real evaluations, agents connected to real APIs, and deployments with tests, logs and cost tracking.
+
 I'm focused on **Forward Deployed / AI Engineering** roles: taking a customer problem from discovery to a working solution.
 
 🇧🇷 Native Portuguese · 🇺🇸 Native English
