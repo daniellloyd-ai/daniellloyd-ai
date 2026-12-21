@@ -1,4 +1,4 @@
-# Hi, I'm [Daniel Lloyd] 👋
+# Hi, I'm Daniel Lloyd 👋
 
 **AI Engineer · LLMs, RAG and agents · Australian · Rio de Janeiro, Brazil (remote-friendly)**
 
